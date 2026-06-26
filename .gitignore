@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Environment secrets - never commit real keys
+.env
+*/.env
+!.env.example
+!*/.env.example
+
+# Build output
+dist/
+*/dist/
+build/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# Antigravity / VS Code agent local state (safe to ignore if present)
+.antigravity/
